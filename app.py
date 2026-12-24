@@ -1,6 +1,7 @@
 import streamlit as st
 from google import genai
 
+st.set_page_config(page_title="Scam Message Checker")
 st.title("Scam Message Checker")
 st.caption("Your message is sent to Google's AI. Remove names, numbers and OTPs. Results can be wrong.")
 message = st.text_area("Paste the message", max_chars=1000)
